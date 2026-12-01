@@ -14,15 +14,16 @@ passphrase=""
 # for request-proof command, sample data as below
 [[request]]
 nonce=1767583814
-vk="0x0018633ccc663a0fd37ddff9575230ceeb25f60c391c65c71e512b9afa1eaa67"
-public_value_digest="0x1af2983076bc7f8a248617effe2590e562cc6d28133de24f4ce2c78ed70aa6b2"
-img_url="https://picodemo.s3.us-west-2.amazonaws.com/reth-elf-new"
-input_url="https://picodemo.s3.us-west-2.amazonaws.com/reth_input_24165764.bin"
+# Pico v3.2.0 perf/bench_data/rv64/reth-elf proving Ethereum block 26534016
+vk="0x00c9b6e999f21aba6880abe3c9f1737458ec58c7ceaaa6f5b404aa851933d60c"
+public_value_digest="0x1daa0d31603ddc51a83aefc1d049f9d05fc7b1d6950426e346286e19d2b7233d"
+img_url="https://picodemo.s3.us-west-2.amazonaws.com/reth-elf-pico320"
+input_url="https://picodemo.s3.us-west-2.amazonaws.com/reth320_input_26534016.bin"
 input_data="0x"
 max_fee="1000000000000000000"
 min_stake="1000000000000000000000"
 deadline=1767627013 # note, should be a future time in less than 30 days
-version=0 # pico verifier version, default to 0
+version=1 # pico verifier version: 1 for Pico v3.2.0 programs (0 is the Pico v1.2.2 verifier)
 
 # for refund command
 [refund]
