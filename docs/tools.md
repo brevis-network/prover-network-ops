@@ -145,7 +145,7 @@ Unstaking happens in two stages: submit the request, wait for the delay period, 
     | keystore | Path to your Ethereum account keystore JSON |
     | passphrase | Passphrase for the keystore |
 
-   Adjust the parameters inside each `[[request]]` section as needed. Add multiple `[[request]]` sections to submit more than one proof request.
+   Adjust the parameters inside each `[[request]]` section as needed. Add multiple `[[request]]` sections to submit more than one proof request. Programs built with Pico `v3.2.0` need `version=1`; see [How to Request a Proof](./request_proof.md).
 
 3. Run:
 
